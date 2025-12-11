@@ -1,0 +1,21 @@
+{
+    "name": "zeleznypa/dibi-binary-issue",
+    "description": "Example of dibi binary issue",
+    "type": "project",
+    "require": {
+        "dibi/dibi": "^5.1",
+        "symfony/uid": "^8.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Zeleznypa\\DibiBinaryIssue\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Pavel Železný",
+            "email": "pavel.zelezny@interitty.org"
+        }
+    ]
+}
